@@ -1,7 +1,6 @@
 class Jobvm < Formula
   desc "CLI for ephemeral GitHub Actions runners on Google Cloud"
   homepage "https://jobvm.dev/docs/cli/"
-  version "1.4.1"
   license all_of: ["Apache-2.0", "Elastic-2.0"]
 
   livecheck do
