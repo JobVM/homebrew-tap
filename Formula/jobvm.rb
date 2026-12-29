@@ -5,7 +5,7 @@ class Jobvm < Formula
   license all_of: ["Apache-2.0", "Elastic-2.0"]
 
   livecheck do
-    url "https://github.com/JobVM/cli/releases/latest"
+    url :stable
     strategy :github_latest
   end
 
