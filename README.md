@@ -8,6 +8,8 @@ This tap installs the `jobvm` CLI from the public releases of [JobVM/cli](https:
 brew install jobvm/tap/jobvm
 ```
 
+Newer Homebrew versions require trusting third-party formulae first. If Homebrew asks, run `brew trust --formula jobvm/tap/jobvm` and then install.
+
 ## Upgrade
 
 ```sh

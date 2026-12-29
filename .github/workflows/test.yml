@@ -38,6 +38,7 @@ jobs:
           mkdir -p "${tap_parent}"
           rm -rf "${tap_dir}"
           ln -s "${GITHUB_WORKSPACE}" "${tap_dir}"
+          brew trust --formula jobvm/tap/jobvm
 
       - name: style check
         run: brew style jobvm/tap/jobvm
