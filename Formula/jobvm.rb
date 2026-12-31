@@ -10,23 +10,23 @@ class Jobvm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JobVM/cli/releases/download/v1.4.1/jobvm-darwin-arm64.tar.gz"
-      sha256 "92834f795a1c60f028f4a4c10e7ff2297962a38da61f5d2eb8b5b950b12aa7fc"
+      url "https://github.com/JobVM/cli/releases/download/v1.4.2/jobvm-darwin-arm64.tar.gz"
+      sha256 "5fe5dd3fac76442540ab38ae4bc9ef4065a8b9934e253e050c1fe7a0860f7db1"
     end
     on_intel do
-      url "https://github.com/JobVM/cli/releases/download/v1.4.1/jobvm-darwin-amd64.tar.gz"
-      sha256 "7b4964fa69e2033b414cf92161d5f608ad0dbd9a3d3d55324d057f1471d2508a"
+      url "https://github.com/JobVM/cli/releases/download/v1.4.2/jobvm-darwin-amd64.tar.gz"
+      sha256 "118c7567ad45613d286cd6027bcd859d9956193ffbb72affef04381247cd0378"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JobVM/cli/releases/download/v1.4.1/jobvm-linux-arm64.tar.gz"
-      sha256 "792a536d35543a9b6ff3732c31c3fe17c9b510a99dd53bbf30592dcac1ecbea1"
+      url "https://github.com/JobVM/cli/releases/download/v1.4.2/jobvm-linux-arm64.tar.gz"
+      sha256 "fb95dc1bc434cf0db2dec0fa1329ee9bb9195e52ce4cce5100f6ee6b7ff0deba"
     end
     on_intel do
-      url "https://github.com/JobVM/cli/releases/download/v1.4.1/jobvm-linux-amd64.tar.gz"
-      sha256 "7e5a03e2272f6aed5746c79ee13dcc81758d031339aa3f8f7abd985b62fff413"
+      url "https://github.com/JobVM/cli/releases/download/v1.4.2/jobvm-linux-amd64.tar.gz"
+      sha256 "49bf8bde80fcab595c89f9eda70a326c6835438489990b8211782ab44e1f7b66"
     end
   end
 
