@@ -38,7 +38,13 @@ For Cosign signature verification of the release archives, see [https://jobvm.de
 
 ## Maintenance
 
-To update `Formula/jobvm.rb` for a new `JobVM/cli` release:
+The workflow `update formula` looks for a new `JobVM/cli` release each hour. It checks the signature, tests the new formula on macOS and Linux, and commits it. To start it at once:
+
+```sh
+gh workflow run update.yml --repo JobVM/homebrew-tap
+```
+
+To update `Formula/jobvm.rb` by hand (needs [cosign](https://docs.sigstore.dev/cosign/system_config/installation/)):
 
 ```sh
 ./scripts/update-formula.sh X.Y.Z

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Update Formula/jobvm.rb to match a published JobVM/cli release.
 # Usage: ./scripts/update-formula.sh VERSION
+# It needs cosign: the script checks the signature of SHA256SUMS first.
 set -euo pipefail
 
 if [[ $# -ne 1 ]]; then
@@ -23,6 +24,14 @@ trap 'rm -rf "${tmp_dir}"' EXIT
 
 sums_file="${tmp_dir}/SHA256SUMS"
 curl --fail --location --silent --show-error --output "${sums_file}" "${base_url}/SHA256SUMS"
+
+# The release workflow of JobVM/cli signs SHA256SUMS at the tag.
+bundle_file="${sums_file}.sigstore.json"
+curl --fail --location --silent --show-error --output "${bundle_file}" "${base_url}/SHA256SUMS.sigstore.json"
+cosign verify-blob --bundle "${bundle_file}" \
+  --certificate-identity "https://github.com/JobVM/cli/.github/workflows/release.yml@refs/tags/v${version}" \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  "${sums_file}"
 
 sha_for() {
   local asset="$1"
